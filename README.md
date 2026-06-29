@@ -5,12 +5,7 @@
 ---
 
 ## 👨‍💻 About  
-A driven and curious student with a strong passion for entrepreneurship, innovation, and learning.  
-With hands-on experience in startup-style projects, team-based challenges, and hackathons, he thrives in dynamic environments that demand adaptability, creative thinking, and collaboration.  
-
-Currently focused on developing his **Front-end development** and **entrepreneurship** skills while engaging in entrepreneurial initiatives. He is known for his ability to learn, solve problems, and contribute meaningfully to team efforts.  
-
-Passionate about creating meaningful solutions, he sees every project as a chance to **grow, build, and make a real impact**.  
+Builds software at the intersection of user need and technical possibility — shipping production applications across productivity tooling, AI integration, and platform architecture. Approaches development not as a sequence of features to implement, but as a series of problems to understand deeply before deciding they are worth solving. Navigates the full arc from identifying a meaningful problem to deploying a working system, consistently treating code as the final expression of clear thinking rather than its starting point.
 
 ---
 
