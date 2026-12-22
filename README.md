@@ -1,41 +1,41 @@
-# Davood Akrami | Junior Front-End Developer, passionate about AI & Entrepreneurship 🚀  
+# Davood Akrami
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C9A7&width=700&lines=Front-End+Developer+%7C+AI+Enthusiast+%7C+Entrepreneur;Building+solutions+with+Next.js+and+React;Passionate+about+innovation+%26+startups)](https://git.io/typing-svg)
+**Front-end developer** · Computer Science student at Shiraz University
 
----
+[Portfolio](https://davoodakrami.ir) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/davood-akrami-72014a329/) &nbsp;·&nbsp; [Email](mailto:akramii.davood@gmail.com)
 
-## 👨‍💻 About  
-Builds software at the intersection of user need and technical possibility — shipping production applications across productivity tooling, AI integration, and platform architecture. Approaches development not as a sequence of features to implement, but as a series of problems to understand deeply before deciding they are worth solving. Navigates the full arc from identifying a meaningful problem to deploying a working system, consistently treating code as the final expression of clear thinking rather than its starting point.
+I build web apps with React, Next.js, and TypeScript. Lately, I’ve been exploring how much attention an interface should ask for. A music visualizer should fade into the background. An AI assistant about to act on someone’s behalf should probably interrupt.
 
----
+## Selected work
 
-## 🛠️ Tech Stack  
+### [Resonance](https://github.com/DavoodAkrami/resonance-macos-live-wallpaper) · macOS
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,js,ts,tailwind,git,redux&theme=dark" />
-</p>
+*How do you make music visible without making it hard to focus?*
 
----
+<a href="https://github.com/DavoodAkrami/resonance-macos-live-wallpaper">
+  <img width="100%" alt="Liquid Aurora in Resonance — translucent violet and teal waves on a dark desktop" src="https://raw.githubusercontent.com/DavoodAkrami/resonance-macos-live-wallpaper/main/Resonance/Resources/Previews/0.jpg">
+</a>
 
-## 📊 GitHub Stats  
+<sub>Liquid Aurora · One of 20 scenes that respond to music in real time.</sub>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DavoodAkrami&show_icons=true&theme=radical" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DavoodAkrami&theme=radical" height="160"/>
-</p>
+I built a native Mac app that uses Metal to render live wallpapers behind your desktop icons. When you want less movement, you can switch to an ambient scene or a still image.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DavoodAkrami&bg_color=0d1117&color=00C9A7&line=00C9A7&point=FFFFFF&area=true&hide_border=true" />
-</p>
+[Download for macOS](https://github.com/DavoodAkrami/resonance-macos-live-wallpaper/releases/latest) &nbsp;·&nbsp; [Browse all 65 wallpapers](https://github.com/DavoodAkrami/resonance-macos-live-wallpaper/blob/main/docs/wallpapers.md)
 
----
+### [Pushtiban](https://github.com/DavoodAkrami/pushtiban) · Customer support
 
-## 📫 Contact Me  
+*When should an AI assistant stop and ask for permission?*
 
-- 📧 Email: **[akramii.davood@gmail.com](mailto:akramii.davood@gmail.com)**  
-- 💼 LinkedIn: [Davood Akrami](https://www.linkedin.com/in/davood-akrami-72014a329/)
-- 🌐 My website:  [davoodakrami.ir](https://davoodakrami.ir)
+Pushtiban brings Telegram and Instagram conversations into one right-to-left workspace for Persian-speaking support teams. The AI assistant can answer questions and carry out approved actions. The design challenge is making that boundary clear to the person running the inbox.
 
----
+### [Productivity Hub](https://github.com/DavoodAkrami/productivity-hub) · Personal workspace
 
-✨ *Thanks for visiting my profile! Feel free to check out my pinned projects below ⬇️*  
+*What happens after you bookmark a link?*
+
+I wanted a place to keep the reason I saved a page alongside the page itself. Productivity Hub brings bookmarks, notes, tasks, and AI chat into one workspace, with Supabase for authentication and Redux Toolkit for client state.
+
+## What I’m working on now
+
+I’m building **Chaharbagh** with a small team to help teenagers explore their strengths. One question we’re working through is how to turn a broad result like “you’re creative” into something a teenager can actually try this week.
+
+If you’re building tools for learning or experimenting with AI interfaces, [I’d love to hear what you’re working on](mailto:akramii.davood@gmail.com).
